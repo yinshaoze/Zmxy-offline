@@ -1,0 +1,14 @@
+# 生成物
+/out/
+/.venv/
+/dist/
+/build/
+__pycache__/
+*.pyc
+
+# 本地配置
+.env
+
+# Maven 构建中间产物（prebuilt/swfutil.jar 要保留）
+/swfutil/libs/*.jar
+/swfutil/target/
